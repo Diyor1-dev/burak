@@ -1,5 +1,5 @@
 {
-  "name": "version",
+  "name": "burak",
   "version": "1.0.0",
   "description": "This is burak project backend",
   "main": "src/server.ts",
@@ -12,6 +12,7 @@
   "author": "MIT",
   "license": "ISC",
   "dependencies": {
+    "dotenv": "^16.0.0",
     "moment": "^2.31.0"
   },
   "devDependencies": {
